@@ -1,0 +1,25 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Add some spacing below navbar */
+body > nav.navbar {
+    margin-bottom: 0;
+}
+
+header, main {
+    min-height: 60vh;
+}
+
+.feature-card {
+    border-radius: 0.75rem;
+}
+
+.card {
+    border-radius: 0.75rem;
+}
+
+/* Make footer stick nicely at bottom for small pages */
+footer {
+    font-size: 0.9rem;
+}
